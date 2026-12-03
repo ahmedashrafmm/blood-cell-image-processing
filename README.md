@@ -1,4 +1,3 @@
-[blood_cells_project_readme.md](https://github.com/user-attachments/files/28397022/blood_cells_project_readme.md)
 # Blood Cells Image Processing Project
 
 ## Overview
@@ -77,7 +76,7 @@ Removes noise while preserving edges and important image details.
 1. Clone the repository:
 
 ```bash
-git clone https://github.com/your-username/blood-cells-project.git
+git clone https://github.com/ahmedashrafmm/blood-cell-image-processing.git
 ```
 
 2. Install required libraries:
